@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>Nazirjon &amp; Sevarahon — 16-sentabr</title>
+<meta property="og:title" content="Nazirjon & Sevarahon — 16-sentabr">
+<meta property="og:description" content="Bizning to'yimizga marhamat qilib tashrif buyurishingizni so'raymiz. Hayotimizning eng baxtli kunida yonimizda bo'lishingizni xohlaymiz.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="photo1.jpg">
+
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤍</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,7 +51,7 @@ body {
   -webkit-font-smoothing: antialiased;
   position: relative;
 }
-body.pre-reveal { overflow: hidden; height: 100vh; touch-action: none; }
+body.pre-reveal { overflow: hidden; height: 100vh; height: 100dvh; touch-action: none; }
 img { max-width: 100%; height: auto; }
 ::selection { background: var(--gold-bright); color: var(--navy-deep); }
 
@@ -360,60 +365,6 @@ section {
   touch-action: manipulation; transition: transform 0.2s, background 0.3s;
 }
 
-/* ===================== RSVP ===================== */
-#rsvp {
-  background: linear-gradient(180deg, #1c1826, var(--navy-deep));
-}
-#rsvp .section-title, #rsvp .eyebrow { color: var(--pearl); }
-#rsvp .eyebrow { color: var(--gold-bright); }
-.rsvp-form {
-  padding: 32px 20px; background: rgba(255,255,255,.04); backdrop-filter: blur(12px);
-  border: 1px solid rgba(228,198,140,.2); border-radius: 16px;
-  box-shadow: 0 20px 40px -15px rgba(0,0,0,.4);
-}
-.field { position: relative; margin-bottom: 24px; }
-.field input, .field select, .field textarea {
-  width: 100%; background: transparent; border: none; border-bottom: 1px solid rgba(228,198,140,.3);
-  color: var(--pearl); font-family: var(--font-body); font-size: 16px; /* 16px prevents iOS zoom */
-  outline: none; border-radius: 0; padding: 24px 4px 10px;
-  -webkit-appearance: none; appearance: none;
-}
-.field input, .field select { height: 56px; }
-.field textarea { height: 100px; resize: none; padding-top: 24px; }
-.field label {
-  position: absolute; left: 4px; top: 20px; color: rgba(243,234,224,.5); font-size: 1rem;
-  pointer-events: none; transition: all 0.3s var(--ease-lux);
-}
-.field input:focus ~ label, .field input:not(:placeholder-shown) ~ label,
-.field select:focus ~ label, .field select:valid ~ label,
-.field textarea:focus ~ label, .field textarea:not(:placeholder-shown) ~ label {
-  top: 0px; font-size: 0.7rem; letter-spacing: .1em; color: var(--gold-bright); text-transform: uppercase;
-}
-.field select {
-  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23E4C68C%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
-  background-repeat: no-repeat; background-position: right 8px center; background-size: 10px auto;
-}
-.field select option { background: var(--navy-deep); color: var(--pearl); }
-.field-error {
-  display: block; color: #e39a9a; font-size: 0.75rem; margin-top: 6px;
-  opacity: 0; max-height: 0; overflow: hidden; transition: opacity 0.3s, max-height 0.3s;
-}
-.field-error.show { opacity: 1; max-height: 30px; }
-.field.invalid input, .field.invalid select, .field.invalid textarea { border-color: #e39a9a; }
-.submit-btn {
-  width: 100%; min-height: 56px; border: none; border-radius: 999px; cursor: pointer;
-  background: linear-gradient(120deg, var(--gold), var(--gold-bright), var(--gold));
-  background-size: 200% 100%;
-  color: #2b1f0d; font-family: var(--font-body); letter-spacing: .2em; text-transform: uppercase; font-size: 0.8rem; font-weight: 500;
-  touch-action: manipulation; transition: transform 0.2s;
-}
-.submit-btn:active { transform: scale(0.97); }
-.form-msg {
-  text-align: center; color: var(--gold-bright); font-family: var(--font-display); font-style: italic;
-  font-size: 1.3rem; margin-top: 0; opacity: 0; max-height: 0; overflow: hidden; transition: all 0.5s;
-}
-.form-msg.show { opacity: 1; max-height: 100px; margin-top: 24px; }
-
 /* ===================== FOOTER / MUSIC ===================== */
 footer {
   background: var(--navy-deep); color: rgba(243,234,224,.5); text-align: center;
@@ -505,10 +456,7 @@ footer .fname { font-family: var(--font-display); font-style: italic; color: var
   .map-caption { width: 40%; justify-content: center; text-align: center; padding: 50px; }
   .route-btn { align-self: center; }
   
-  .rsvp-form { padding: 50px 44px; border-radius: 6px 40px 6px 40px; }
-  .submit-btn:hover { background-position: 100% 0; transform: translateY(-2px); }
-  
-  .music-player { padding: 8px 16px 8px 8px; }
+.music-player { padding: 8px 16px 8px 8px; }
   .vinyl { width: 36px; height: 36px; }
   .music-label { display: block; }
 }
