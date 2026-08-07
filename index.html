@@ -1011,12 +1011,7 @@ document.addEventListener('keydown', e => {
   if(e.key === 'ArrowLeft') navLightbox(-1);
 });
 
-/* ---------- RSVP Form ---------- */
 
-  
-  if(!valid) return;
-  document.getElementById('formMsg').classList.add('show');
-  if(window.confetti && !isWeakDevice) confetti({particleCount: 60, spread: 80, origin: {y: .8}});
   this.reset();
   document.querySelectorAll('.field').forEach(f => showErr(f, false));
 });
