@@ -697,46 +697,7 @@ footer .fname { font-family: var(--font-display); font-style: italic; color: var
   </div>
 </section>
 
-<!-- ============ RSVP ============ -->
-<section id="rsvp" class="gated-section">
-  <div class="section-inner">
-    <span class="eyebrow">Sizni kutamiz</span>
-    <h2 class="section-title">Ishtirokingizni tasdiqlang</h2>
-    <p class="section-sub" style="color:rgba(243,234,224,.65);">2026-yil 1-avgustgacha javob bering.</p>
 
-    <form class="rsvp-form" id="rsvpForm" novalidate>
-      <div class="field" data-field="fname">
-        <input type="text" id="fname" required placeholder=" ">
-        <label for="fname">Ismingiz</label>
-        <span class="field-error">Iltimos, ismingizni kiriting</span>
-      </div>
-      <div class="field" data-field="femail">
-        <input type="email" id="femail" required placeholder=" ">
-        <label for="femail">Elektron pochta</label>
-        <span class="field-error">To'g'ri manzil kiriting</span>
-      </div>
-      <div class="field" data-field="fattend">
-        <select id="fattend" required>
-          <option value="" disabled selected></option>
-          <option value="yes">Albatta boraman</option>
-          <option value="no">Afsuski, kela olmayman</option>
-        </select>
-        <label for="fattend">Kela olasizmi?</label>
-        <span class="field-error">Javobingizni tanlang</span>
-      </div>
-      <div class="field">
-        <input type="number" min="0" max="5" id="fguests" placeholder=" ">
-        <label for="fguests">Mehmonlar soni</label>
-      </div>
-      <div class="field">
-        <textarea id="fmsg" placeholder=" "></textarea>
-        <label for="fmsg">Tilak (ixtiyoriy)</label>
-      </div>
-      <button type="submit" class="submit-btn">Javobni yuborish</button>
-      <div class="form-msg" id="formMsg">Muhabbat bilan qabul qilindi ✦</div>
-    </form>
-  </div>
-</section>
 
 <footer class="gated-section">
   <span class="fname">Nazirjon &amp; Sevarahon</span>
@@ -1051,29 +1012,7 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- RSVP Form ---------- */
-const rsvpForm = document.getElementById('rsvpForm');
-function showErr(field, show) {
-  field.classList.toggle('invalid', show);
-  const err = field.querySelector('.field-error');
-  if(err) err.classList.toggle('show', show);
-}
-rsvpForm.addEventListener('submit', function(e) {
-  e.preventDefault();
-  let valid = true;
-  const checks = [
-    {id: 'fname', type: 'text'},
-    {id: 'femail', type: 'email'},
-    {id: 'fattend', type: 'select'}
-  ];
-  checks.forEach(c => {
-    const el = document.getElementById(c.id);
-    const parent = el.closest('.field');
-    let ok = false;
-    if(c.type === 'text' || c.type === 'select') ok = el.value.trim().length > 0;
-    if(c.type === 'email') ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
-    showErr(parent, !ok);
-    if(!ok) valid = false;
-  });
+
   
   if(!valid) return;
   document.getElementById('formMsg').classList.add('show');
