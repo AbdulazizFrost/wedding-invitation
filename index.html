@@ -998,7 +998,7 @@ function openDirections() {
   const query = "40.43597,71.76133";
   if (/(iPad|iPhone|iPod)/g.test(navigator.userAgent)) {
     // Open Apple Maps natively on iOS
-    window.open("http://maps.apple.com/?q=" + query, "_blank");
+    window.location.href = "http://maps.apple.com/?q=" + query;
   } else {
     // Open Google Maps natively on Android / Web
     window.open("https://maps.google.com/maps?q=" + query, "_blank");
